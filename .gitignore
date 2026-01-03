@@ -1,0 +1,36 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Platform builds
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+
+# IDE/Editor
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS filesy
+.DS_Store
+Thumbs.db
+
+# Logs/temporary
+*.log
+*.swp
+*.tmp
+
+# Symbolication/obfuscation
+app.*.symbols
+app.*.map.json
