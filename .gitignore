@@ -30,7 +30,7 @@ Thumbs.db
 *.log
 *.swp
 *.tmp
-
+firebase.json
 # Symbolication/obfuscation
 app.*.symbols
 app.*.map.json
