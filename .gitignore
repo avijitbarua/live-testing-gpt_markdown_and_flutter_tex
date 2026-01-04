@@ -34,3 +34,5 @@ firebase.json
 # Symbolication/obfuscation
 app.*.symbols
 app.*.map.json
+.firebase/
+.github/
