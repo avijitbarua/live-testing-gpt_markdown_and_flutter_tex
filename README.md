@@ -9,6 +9,11 @@ A minimal, single-page Flutter app to compare **gpt_markdown** (ChatGPT-style ma
 - One-click launch to an external HTML → Markdown converter
 - Clean, light-only Material 3 styling
 
+## Live Preview
+
+Visit the [live demo](https://gpt-markdown-flutter-tex-test.web.app/) to test the renderer in action.
+
+
 ## Tech Stack
 - Flutter (Material 3)
 - Packages: `gpt_markdown`, `flutter_tex`, `url_launcher`
